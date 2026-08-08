@@ -32,14 +32,14 @@ An open-source, custom-built FPV quadcopter and dedicated remote transmitter bui
 # =============================================
 1. REMOTE TRANSMITTER
 
-# [ 2S1P 7.4V Li-ion ] +---> [ Mini360 Buck Converter ] +---> 5V ---> [ ESP32 (TX) ] +---> [ Dual Analog Joysticks ]\n
+[ 2S1P 7.4V Li-ion ] +---> [ Mini360 Buck Converter ] +---> 5V ---> [ ESP32 (TX) ] +---> [ Dual Analog Joysticks ]\n
 ----------------(ADC Inputs)----------------
-# (Throttle, Roll, Pitch, Yaw) +---> ESP-NOW Protocol +---> (2.4 GHz Low Latency Wireless)
+(Throttle, Roll, Pitch, Yaw) +---> ESP-NOW Protocol +---> (2.4 GHz Low Latency Wireless)
 
 # =============================================
 2. QUADCOPTER
 
-# [ 3S 11.1V LiPo Battery ] +---> [ PDB-XT60 ] +---> Direct VBat --->\n
+[ 3S 11.1V LiPo Battery ] +---> [ PDB-XT60 ] +---> Direct VBat --->\n
 [ Quattro 4-in-1 20A ESC ] +---> [ 4x MT2204 Motors ] +---> 5V Rail--->
 [ ESP32 (RX / Flight Controller) ] +---> (I2C) ---> [ MPU6050 IMU ] +---> (PWM / DShot) ---> [ ESC Signal ]
 
